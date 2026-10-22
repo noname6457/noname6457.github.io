@@ -1,0 +1,188 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #f3eee6;
+    --panel: #fffaf3;
+    --header: #e8dccb;
+    --footer: #e3d5c2;
+    --accent: #b58a5a;
+    --accent-dark: #8f6840;
+    --text: #3f352c;
+    --muted: #74685d;
+    --border: #d8c8b4;
+    --error: #a13f35;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--background);
+}
+
+.container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.site-header {
+    background-color: var(--header);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 4px 12px rgba(90, 70, 50, 0.12);
+}
+
+.site-header h1 {
+    margin: 0 0 8px;
+}
+
+.site-header p {
+    margin: 0;
+    color: var(--muted);
+}
+
+main {
+    flex: 1;
+}
+
+.calculator-card {
+    max-width: 650px;
+    margin: 32px auto;
+    padding: 24px;
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(90, 70, 50, 0.10);
+}
+
+.calculator-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+label,
+legend {
+    font-weight: 700;
+}
+
+legend {
+    margin-bottom: 10px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    margin-top: 7px;
+    padding: 10px 12px;
+    font: inherit;
+    color: var(--text);
+    background-color: #fffdf9;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(181, 138, 90, 0.16);
+}
+
+fieldset {
+    padding: 18px;
+    background-color: #faf3e9;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.radio-label,
+.checkbox-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.radio-label:last-child,
+.checkbox-label:last-child {
+    margin-bottom: 0;
+}
+
+.radio-label input,
+.checkbox-label input {
+    margin-right: 8px;
+}
+
+#option-block,
+#property-block {
+    padding: 18px;
+    background-color: #f7ede0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.message {
+    min-height: 20px;
+    margin: 6px 0 0;
+}
+
+.error-message {
+    color: var(--error);
+}
+
+.result-box {
+    margin-top: 24px;
+    padding: 18px;
+    background-color: #efe2d0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.result-box h3 {
+    margin: 0 0 8px;
+}
+
+.result-box p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent-dark);
+}
+
+.site-footer {
+    margin-top: 24px;
+    color: var(--muted);
+    background-color: var(--footer);
+    border-top: 1px solid var(--border);
+    box-shadow: 0 -4px 12px rgba(90, 70, 50, 0.08);
+}
+
+.site-footer p {
+    margin: 0;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        padding: 16px;
+    }
+
+    .calculator-card {
+        margin: 20px auto;
+        padding: 18px;
+    }
+}

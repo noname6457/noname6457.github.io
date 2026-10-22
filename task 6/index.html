@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Задание 6 — калькулятор стоимости услуги</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Калькулятор стоимости услуги</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="calculator-card">
+            <h2>Расчёт стоимости</h2>
+
+            <form id="calculator-form">
+                <div class="form-group">
+                    <label for="quantity">Количество:</label>
+                    <input
+                        id="quantity"
+                        name="quantity"
+                        type="text"
+                        inputmode="numeric"
+                        value="1"
+                        placeholder="Введите количество"
+                    >
+                    <p id="error-message" class="message error-message"></p>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Тип услуги:</legend>
+
+                    <label class="radio-label">
+                        <input type="radio" name="service-type" value="basic" checked>
+                        Базовая услуга — 1000 ₽
+                    </label>
+
+                    <label class="radio-label">
+                        <input type="radio" name="service-type" value="delivery">
+                        Услуга с доставкой — 1500 ₽
+                    </label>
+
+                    <label class="radio-label">
+                        <input type="radio" name="service-type" value="premium">
+                        Премиум-услуга — 2500 ₽
+                    </label>
+                </fieldset>
+
+                <div id="option-block" class="form-group hidden">
+                    <label for="service-option">Вариант доставки:</label>
+                    <select id="service-option" name="service-option">
+                        <option value="0">Обычная — без доплаты</option>
+                        <option value="500">Срочная — +500 ₽</option>
+                        <option value="1000">Экспресс — +1000 ₽</option>
+                    </select>
+                </div>
+
+                <div id="property-block" class="form-group hidden">
+                    <label class="checkbox-label">
+                        <input id="service-property" type="checkbox" name="service-property">
+                        Расширенная гарантия — +700 ₽
+                    </label>
+                </div>
+            </form>
+
+            <div class="result-box">
+                <h3>Стоимость заказа</h3>
+                <p id="result">Итоговая стоимость: 1000 ₽</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Задание 6</p>
+        </div>
+    </footer>
+</body>
+</html>
