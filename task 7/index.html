@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Задание 7 — галерея изображений</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Галерея изображений</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="gallery-card">
+            <h2>Горизонтальный слайдер</h2>
+
+            <div class="slider">
+                <button
+                    id="prev-button"
+                    class="slider-button"
+                    type="button"
+                    aria-label="Предыдущая страница"
+                >
+                    &#10094;
+                </button>
+
+                <div class="slider-window">
+                    <div id="slider-track" class="slider-track">
+                        <img src="images/image1.jpg" alt="Изображение 1">
+                        <img src="images/image2.jpg" alt="Изображение 2">
+                        <img src="images/image3.jpg" alt="Изображение 3">
+                        <img src="images/image4.jpg" alt="Изображение 4">
+                        <img src="images/image5.jpg" alt="Изображение 5">
+                        <img src="images/image6.jpg" alt="Изображение 6">
+                        <img src="images/image7.jpg" alt="Изображение 7">
+                        <img src="images/image8.jpg" alt="Изображение 8">
+                    </div>
+                </div>
+
+                <button
+                    id="next-button"
+                    class="slider-button"
+                    type="button"
+                    aria-label="Следующая страница"
+                >
+                    &#10095;
+                </button>
+            </div>
+
+            <div class="pager" aria-live="polite">
+                <span>Страница</span>
+                <strong id="current-page">1</strong>
+                <span>из</span>
+                <strong id="total-pages">3</strong>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© Задание 7</p>
+        </div>
+    </footer>
+</body>
+</html>
